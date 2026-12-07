@@ -1,0 +1,16 @@
+[package]
+name = "laravel-rust-activecampaign"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "ActiveCampaign API v3 client for Laravel for Rust: contacts, lists, tags, deals, pipelines, campaigns, automations, webhooks and users"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-activecampaign"
+keywords = ["laravel", "activecampaign", "crm", "email-marketing", "api-client"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
