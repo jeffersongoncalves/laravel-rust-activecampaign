@@ -2,6 +2,10 @@
 
 # Laravel Rust ActiveCampaign
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-activecampaign?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-activecampaign/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-activecampaign/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-activecampaign/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-activecampaign?style=flat-square)](LICENSE.md)
+
 [ActiveCampaign](https://www.activecampaign.com/) API v3 client for [Laravel for Rust](https://laravel.com/rust): contacts (incl. sync by email), lists and subscriptions, tags and contact tags, deals, pipelines, campaigns, automations, webhooks and users.
 
 Rust port of [jeffersongoncalves/laravel-activecampaign](https://github.com/jeffersongoncalves/laravel-activecampaign).
