@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-activecampaign](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-activecampaign = "0.1"
+jeffersongoncalves-laravel-rust-activecampaign = "0.1"
 ```
 
 ```rust

@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-activecampaign"
+name = "jeffersongoncalves-laravel-rust-activecampaign"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "ActiveCampaign API v3 client for Laravel for Rust: contacts, list
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-activecampaign"
 keywords = ["laravel", "activecampaign", "crm", "email-marketing", "api-client"]
+
+[lib]
+name = "laravel_rust_activecampaign"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
